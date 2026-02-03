@@ -1,1 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Razonamiento Cuantitativo 1</title>
+    <meta name="description" content="Herramienta educativa para clasificar números en conjuntos (naturales, enteros y racionales) y resolver operaciones aritmeticas con explicaciones paso a paso.">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
 
+    <header>
+        <div class="header">
+            <h1>Herramienta educativa de Razonamiento Cuantitativo</h1>
+            <p class="header-desc">
+                Herramienta educativa para clasificar números en conjuntos (naturales, enteros y racionales) y crear operaciones aritmeticas con explicaciones paso a paso.
+            </p>
+        </div>
+    </header>
+
+    <div class="principal"></div>
+    <nav class="opciones-nav" role="tablist">
+        <button class="tab-btn" role="tab">
+            <span class="nav-tab-text">Conjuntos de números</span>
+        </button>
+        <button class="tab-btn" role="tab">
+            <span class="nav-tab-text">Operaciones aritmeticas</span>
+        </button>
+        <button class="tab-btn" role="tab">
+            <span class="nav-tab-text">:D</span>
+        </button>
+    </nav>
+
+    <section id="panel-clasificar" class="tab-panel active">
+
+        <div class="card">
+            <div class="card-header">
+                <h2>Clasificador de Conjunto Números</h2>
+                <p>Ingresa un número y selecciona un conjunto para verificar si pertenece a él.</p>
+            </div>
+
+            <div class="card-body">
+                <div class="card-object"
+                <label>Inserte el Número</label>
+                <input type="text" id="numero-input" placeholder="Ej: 1, -8, 3/4, 7.6">
+                </div>
+
+                <div class="card-object">
+                    <select id="select-conjuntos">
+                        <option value="">Seleccione un conjunto</option>
+                        <option value="naturales">Naturales (N)</option>
+                        <option value="enteros">Enteros (Z)</option>
+                        <option value="racionales">Racionales (Q)</option>
+                    </select>
+                </div>
+                <button class="tab-btn" id="btn-clasificador" type="button">Evaluar</button>
+            </div>
+        </div>
+    </section>
+
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Asperiores iusto, ratione dolores quam ipsa repellendus beatae odit, quisquam nulla officia animi cumque vitae autem? Omnis dolorum odio tenetur temporibus doloremque?</p>
+    </div>
+</body>
+</html>
